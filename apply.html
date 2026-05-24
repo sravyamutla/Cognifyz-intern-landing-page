@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply for Internship | Cognifyz Technologies</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Shared Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Form Specific Styles for Apply Page */
+        .apply-hero {
+            padding: 6rem 0 3rem;
+            text-align: center;
+        }
+
+        .form-container {
+            max-width: 850px;
+            margin: 0 auto 6rem;
+            background: var(--bg-card);
+            backdrop-filter: blur(25px);
+            -webkit-backdrop-filter: blur(25px);
+            border: 1px solid var(--border-color);
+            padding: 4rem;
+            border-radius: 28px;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4), 0 0 40px rgba(139, 92, 246, 0.1);
+            position: relative;
+            animation: slideUp 0.6s ease-out forwards;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .form-container::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, var(--primary), var(--secondary), var(--accent));
+            border-radius: 28px 28px 0 0;
+        }
+
+        .form-group {
+            margin-bottom: 1.8rem;
+            text-align: left;
+        }
+
+        .form-row {
+            display: flex;
+            gap: 24px;
+        }
+
+        .form-row .form-group {
+            flex: 1;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 0.6rem;
+            font-weight: 600;
+            color: #fff;
+            font-size: 0.95rem;
+            letter-spacing: 0.02em;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 16px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 14px;
+            color: #fff;
+            font-family: inherit;
+            font-size: 1rem;
+            transition: all 0.3s cubic-bezier(0.2, 0.8, 0.2, 1);
+        }
+
+        input::placeholder,
+        select::placeholder,
+        textarea::placeholder {
+            color: rgba(255, 255, 255, 0.3);
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 0 20px rgba(139, 92, 246, 0.25);
+            transform: translateY(-2px);
+        }
+
+        select option {
+            background-color: var(--bg-main);
+            color: white;
+            padding: 10px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            margin-top: 2rem;
+            padding: 18px;
+            font-size: 1.25rem;
+            border-radius: 16px;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-muted);
+            text-decoration: none;
+            margin-bottom: 2rem;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        .back-link:hover {
+            color: var(--primary);
+        }
+
+        @media (max-width: 768px) {
+            .form-row {
+                flex-direction: column;
+                gap: 0;
+            }
+
+            .form-container {
+                padding: 2.5rem 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="apply-hero">
+        <div class="container">
+            <h1 class="highlight" style="font-size: 3.5rem;">Internship Application</h1>
+            <p class="intro" style="margin: 1.5rem auto; max-width: 650px; color: var(--text-muted);">Fill out the form
+                below to apply for the Web Developer Internship at Cognifyz Technologies. All fields marked with an
+                asterisk (*) are required.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="form-container">
+            <a href="index.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> Back to Home</a>
+
+            <form action="#" method="POST" id="applicationForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input type="text" id="fullName" name="fullName" required placeholder="Mutla Sravya">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email ID *</label>
+                        <input type="email" id="email" name="email" required placeholder="mutlasravya@gmail.com">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="contactNumber">Contact Number *</label>
+                        <input type="tel" id="contactNumber" name="contactNumber" required
+                            placeholder="+1 234 567 8900">
+                    </div>
+                    <div class="form-group">
+                        <label for="whatsappNumber">WhatsApp Number *</label>
+                        <input type="tel" id="whatsappNumber" name="whatsappNumber" required
+                            placeholder="+1 234 567 8900">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="collegeName">College Name *</label>
+                    <input type="text" id="collegeName" name="collegeName" required
+                        placeholder="University of Technology">
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="branch">Branch / Major *</label>
+                        <input type="text" id="branch" name="branch" required placeholder="e.g. Computer Science">
+                    </div>
+                    <div class="form-group">
+                        <label for="year">Year of Study *</label>
+                        <select id="year" name="year" required>
+                            <option value="" disabled selected>Select Year</option>
+                            <option value="1st Year">1st Year</option>
+                            <option value="2nd Year">2nd Year</option>
+                            <option value="3rd Year">3rd Year</option>
+                            <option value="4th Year">4th Year</option>
+                            <option value="Graduated">Graduated</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="interestedDomain">Interested Domain *</label>
+                        <select id="interestedDomain" name="interestedDomain" required>
+                            <option value="" disabled selected>Select Domain</option>
+                            <option value="Frontend Development">Frontend Development</option>
+                            <option value="Backend Development">Backend Development</option>
+                            <option value="Full Stack Web Development">Full Stack Web Development</option>
+                            <option value="UI/UX Design">UI/UX Design</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="expectedPackage">Expected Stipend/Package (Optional)</label>
+                        <input type="text" id="expectedPackage" name="expectedPackage"
+                            placeholder="e.g. $500/month or Negotiable">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="extraActivities">Extracurricular Activities & Achievements</label>
+                    <textarea id="extraActivities" name="extraActivities" rows="4"
+                        placeholder="List your clubs, hackathons, open source contributions, or leadership roles..."></textarea>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="githubLink">GitHub Profile / Portfolio Link <i
+                                class="fa-brands fa-github text-primary"></i></label>
+                        <input type="url" id="githubLink" name="githubLink"
+                            placeholder="https://github.com/yourusername">
+                    </div>
+                    <div class="form-group">
+                        <label for="linkedinLink">LinkedIn Profile Link <i
+                                class="fa-brands fa-linkedin text-primary"></i></label>
+                        <input type="url" id="linkedinLink" name="linkedinLink"
+                            placeholder="https://linkedin.com/in/yourusername">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="referralCode">Referral Code (If any)</label>
+                    <input type="text" id="referralCode" name="referralCode"
+                        placeholder="Enter alphanumeric referral code">
+                </div>
+
+                <button type="submit" class="btn btn-primary submit-btn">Submit Application <i
+                        class="fa-solid fa-paper-plane" style="margin-left: 10px;"></i></button>
+            </form>
+        </div>
+    </main>
+
+    <!-- Simple Footer -->
+    <footer class="footer" style="padding: 0; border: none; margin-top: 0; background: transparent;">
+        <div class="footer-bottom">
+            <p>&copy; 2026 Cognifyz Technologies. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Form submission simulation
+        document.getElementById('applicationForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+            const btn = document.querySelector('.submit-btn');
+            const originalContent = btn.innerHTML;
+
+            // Loading state
+            btn.innerHTML = 'Submitting... <i class="fa-solid fa-spinner fa-spin" style="margin-left: 10px;"></i>';
+            btn.style.opacity = '0.8';
+            btn.style.pointerEvents = 'none';
+
+            // Success state simulation
+            setTimeout(() => {
+                btn.innerHTML = 'Application Sent Successfully! <i class="fa-solid fa-check" style="margin-left: 10px;"></i>';
+                btn.style.background = 'linear-gradient(135deg, #10b981, #059669)'; // Green success
+                btn.style.opacity = '1';
+                btn.style.boxShadow = '0 10px 30px rgba(16, 185, 129, 0.4)';
+
+                // Redirect back home
+                setTimeout(() => {
+                    window.location.href = 'index.html';
+                }, 2000);
+            }, 1500);
+        });
+    </script>
+</body>
+
+</html>
